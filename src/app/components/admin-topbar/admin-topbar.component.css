@@ -1,0 +1,23 @@
+.admin-topbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 40px;
+  background-color: #121212; /* Darker background to separate from main nav */
+  border-bottom: 1px solid #333;
+  font-size: 0.8rem;
+}
+
+.admin-left, .admin-right {
+  display: flex;
+  gap: 25px;
+}
+
+.admin-topbar a {
+  color: #888;
+  transition: 0.3s ease;
+  font-weight: 600;
+}
+
+.admin-topbar a:hover {
+  color: #ff3366; /* Red/Pink hover effect for admin actions */
+}
